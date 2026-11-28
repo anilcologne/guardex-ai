@@ -1,5 +1,9 @@
 # Contributing to GuardEx
 
+## Overview
+
+This repository welcomes contributions from the community. Please follow the guidelines below to make the contribution process smooth.
+
 Thank you for considering contributing to GuardEx! This document provides guidelines for contributing to the project.
 
 ## Getting Started
